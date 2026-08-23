@@ -11,6 +11,8 @@
 
 
     min-height: 100dvh;
+    max-width: 900px;
+    margin: 0 auto;
 }
 
 .infos_hero {
@@ -25,14 +27,16 @@
 
 .name_user {
     font-size: 3rem;
+    font-weight: 600;
 }
+
 
 .text-app {
     font-size: .9rem;
+    font-weight: 200;
 }
 
 .text-color {
-    font-weight: bold;
     font-size: .9rem;
     color: var(--primaria);
 }
