@@ -85,7 +85,7 @@ export default function Sobre() {
                                 <a href="#contato" className="button button2">
                                     <span>Vamos Conversar</span>
                                 </a>
-                                <a href="#contato" className="button">
+                                <a href="cv_ricardo_cayoca.pdf" download={true} className="button">
                                     <span>Baixar cv</span>
                                 </a>
                             </div>
