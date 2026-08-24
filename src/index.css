@@ -84,6 +84,7 @@
   justify-content: center;
 
   gap: 10px;
+  background-color: transparent;
 }
 
 .button i {

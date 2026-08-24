@@ -12,7 +12,16 @@ export default function Projetos() {
             resultado: "Ajuda empreendedores a terem maior controlo financeiro e reduzirem erros no acompanhamento das movimentações.",
             github: "",
             link: "https://tchova.pythonanywhere.com/",
-            stacks: ["Python", "Flask", "SQLite", "JavaScript"]
+            stacks: [
+                "Arquitetura MVC",
+                "Gestão de fluxo de caixa",
+                "Autenticação",
+                "Modelação de dados",
+                "Python",
+                "Flask",
+                "SQLite",
+                "JavaScript"
+            ]
         },
         {
             img: "sgv.png",
@@ -22,7 +31,17 @@ export default function Projetos() {
             resultado: "Centraliza operações comerciais e facilita o acompanhamento das vendas e do estoque.",
             github: "https://github.com/luby404/SGV-sistema-gest-o-venda",
             link: "https://sgve.onrender.com/",
-            stacks: ["React", "FastAPI", "Python", "Flask"]
+            stacks: [
+                "Arquitetura MVC",
+                "API REST",
+                "Gestão de estoque",
+                "Gestão de vendas",
+                "Modelação de banco de dados",
+                "React",
+                "FastAPI",
+                "Python",
+                "Flask"
+            ]
         },
         {
             img: "propinangola.png",
@@ -32,7 +51,17 @@ export default function Projetos() {
             resultado: "Cria uma ponte entre estudantes e pessoas ou organizações interessadas em apoiar a educação.",
             github: "",
             link: "https://propinangola.org/",
-            stacks: ["Python", "Flask", "Redis", "JavaScript"]
+            stacks: [
+                "Arquitetura web",
+                "Sistema de autenticação",
+                "Integração de pagamentos",
+                "Cache e sessões",
+                "Gestão de ficheiros",
+                "Python",
+                "Flask",
+                "Redis",
+                "JavaScript"
+            ]
         },
         {
             img: "gestao_pedidos.png",
@@ -42,7 +71,18 @@ export default function Projetos() {
             resultado: "Melhora o fluxo de atendimento e facilita o controlo das operações do restaurante.",
             github: "",
             link: "https://sgrestaurante.onrender.com/",
-            stacks: ["Python", "Flask", "JavaScript", "HTML/CSS"]
+            stacks: [
+                "Arquitetura MVC",
+                "Gestão de pedidos",
+                "Gestão de mesas",
+                "Gestão de estoque",
+                "Cardápio digital",
+                "Atualização de estados",
+                "Python",
+                "Flask",
+                "JavaScript",
+                "HTML/CSS"
+            ]
         },
         {
             img: "webevent.png",
@@ -52,7 +92,16 @@ export default function Projetos() {
             resultado: "Ajuda developers a testarem integrações e identificarem problemas rapidamente.",
             github: "",
             link: "https://webevent.pythonanywhere.com/",
-            stacks: ["Python", "Flask", "HTML"]
+            stacks: [
+                "Integração de Webhooks",
+                "Recepção de eventos HTTP",
+                "Inspeção de payloads",
+                "Debug de APIs",
+                "Processamento de eventos",
+                "Python",
+                "Flask",
+                "HTML"
+            ]
         },
         {
             img: "saas_cardapio.png",
@@ -62,7 +111,16 @@ export default function Projetos() {
             resultado: "Reduz custos com impressões e melhora a experiência do cliente durante o atendimento.",
             github: "",
             link: "",
-            stacks: ["React", "FastAPI", "Python"]
+            stacks: [
+                "Arquitetura SaaS",
+                "Cardápio via QR Code",
+                "QR Code",
+                "Gestão de produtos",
+                "Atualização em tempo real",
+                "React",
+                "FastAPI",
+                "Python"
+            ]
         }
     ]
 
@@ -121,20 +179,20 @@ export default function Projetos() {
 
                         <div className="row2">
 
-                            <div 
-                                className="button" 
+                            <button
+                                className="button"
                                 onClick={previousProjeto}
                             >
                                 <i className="ri-arrow-left-line"></i>
-                            </div>
+                            </button>
 
 
-                            <div 
-                                className="button" 
+                            <button
+                                className="button"
                                 onClick={nextProjeto}
                             >
                                 <i className="ri-arrow-right-line"></i>
-                            </div>
+                            </button>
 
                         </div>
 
@@ -156,8 +214,8 @@ export default function Projetos() {
 
                 <div className="projetos_view">
 
-                    <img 
-                        src={`/img/${projeto.img}`} 
+                    <img
+                        src={`/img/${projeto.img}`}
                         alt={projeto.title}
                     />
 
@@ -169,9 +227,9 @@ export default function Projetos() {
 
                     {
                         projeto.stacks.map((el, index) => (
-                            <div 
-                                key={index} 
-                                className="text_float"
+                            <div
+                                key={index}
+                                className="text_projeto_card_stack"
                             >
                                 {el}
                             </div>
@@ -187,8 +245,8 @@ export default function Projetos() {
 
                     {
                         projeto.github &&
-                        <a 
-                            href={projeto.github} 
+                        <a
+                            href={projeto.github}
                             target="_blank"
                             rel="noreferrer"
                             className="button button2"
@@ -204,8 +262,8 @@ export default function Projetos() {
 
                     {
                         projeto.link &&
-                        <a 
-                            href={projeto.link} 
+                        <a
+                            href={projeto.link}
                             target="_blank"
                             rel="noreferrer"
                             className="button button2"
