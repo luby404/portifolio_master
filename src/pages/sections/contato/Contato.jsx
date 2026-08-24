@@ -9,18 +9,11 @@ export default function Contato() {
             <div className="content_contator">
                 <ScrollReveal>
 
-                    <div className="column">
+                    <div className="column infos_contact">
                         <h1>Contato</h1>
                         <p className="text_contato">
                             Se você deseja entrar em contato comigo, seja para discutir oportunidades de trabalho, colaborar em projetos interessantes ou simplesmente para dizer olá, fique à vontade para me enviar uma mensagem através dos links abaixo. Estou sempre aberto a novas conexões e ansioso para ouvir de você!
                         </p>
-                    </div>
-
-                </ScrollReveal>
-
-
-                <ScrollReveal>
-                    <div className="content_contato">
 
                         <div className="grid_links">
                             <a href="https://wa.me/244931617941" target="_blank" className="button button3">
@@ -41,6 +34,15 @@ export default function Contato() {
                                 <span>+244 931 617 941</span>
                             </a>
                         </div>
+                    </div>
+
+                </ScrollReveal>
+
+
+                <ScrollReveal>
+                    <div className="content_contato  column">
+
+                        
 
                     </div>
                 </ScrollReveal>

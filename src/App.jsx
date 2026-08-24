@@ -22,6 +22,7 @@ function App() {
       <Habilidades/>
       <Projetos/>
       <Contato/>
+      <Habilidades/>
     </>
   )
 }
