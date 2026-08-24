@@ -18,6 +18,21 @@
     border-radius: 20px;
 }
 
+hr {
+    opacity: .3;
+}
+
+.text_sobre_card {
+    background-color: var(--bg);
+    font-size: .7rem;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 300;
+    transition: all .3s ease;
+}
+.text_sobre_card:hover {
+    transform: scale(1.1);
+}
 
 .row_app {
     display: flex;
@@ -35,6 +50,9 @@
     height: 320px;
     background-color: transparent;
     border-radius: 50%;
+
+    justify-content: center;
+    align-items: center;
 }
 
 .banner img {
