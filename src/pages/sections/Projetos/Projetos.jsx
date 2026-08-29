@@ -24,6 +24,26 @@ export default function Projetos() {
             ]
         },
         {
+            img: "scl.png",
+            title: "Controle de lucro",
+            categoria: "Sistema Empresarial",
+            descricao: "Sistema web para pequenos negócios (ex: cantinas) controlarem o lucro das suas vendas de forma simples: cadastra os produtos com preço de compra e venda, regista as vendas, e o sistema calcula automaticamente quanto entrou de dinheiro e quanto foi de lucro.",
+            resultado: "Centraliza operações comerciais e facilita o acompanhamento do faturamento e do lucro",
+            github: "https://github.com/luby404/controle_lucro",
+            link: "",
+            stacks: [
+                "Arquitetura MVT",
+                "Calculo de faturamento e lucro",
+                "Gestão de vendas",
+                "Modelação de banco de dados",
+                "Peewee ORM",
+                "Python",
+                "Flask",
+                "Git",
+                "Uv"
+            ]
+        },
+        {
             img: "sgv.png",
             title: "SGVS-IyaSoft",
             categoria: "Sistema Empresarial",
