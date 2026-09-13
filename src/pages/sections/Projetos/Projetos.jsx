@@ -12,56 +12,30 @@ export default function Projetos() {
             resultado: "Ajuda empreendedores a terem maior controlo financeiro e reduzirem erros no acompanhamento das movimentações.",
             github: "",
             link: "https://tchova.pythonanywhere.com/",
-            stacks: [
-                "Arquitetura MVC",
-                "Gestão de fluxo de caixa",
-                "Autenticação",
-                "Modelação de dados",
-                "Python",
-                "Flask",
-                "SQLite",
-                "JavaScript"
-            ]
+            tecnologias: ["Python", "Flask", "SQLite", "JavaScript"],
+            funcionalidades: ["Arquitetura MVC", "Gestão de fluxo de caixa", "Autenticação", "Modelação de dados"]
         },
         {
             img: "scl.png",
-            title: "Controle de lucro",
+            title: "Controle de Lucro",
             categoria: "Sistema Empresarial",
             descricao: "Sistema web para pequenos negócios (ex: cantinas) controlarem o lucro das suas vendas de forma simples: cadastra os produtos com preço de compra e venda, regista as vendas, e o sistema calcula automaticamente quanto entrou de dinheiro e quanto foi de lucro.",
-            resultado: "Centraliza operações comerciais e facilita o acompanhamento do faturamento e do lucro",
+            resultado: "Centraliza operações comerciais e facilita o acompanhamento do faturamento e do lucro.",
             github: "https://github.com/luby404/controle_lucro",
             link: "",
-            stacks: [
-                "Arquitetura MVT",
-                "Calculo de faturamento e lucro",
-                "Gestão de vendas",
-                "Modelação de banco de dados",
-                "Peewee ORM",
-                "Python",
-                "Flask",
-                "Git",
-                "Uv"
-            ]
+            tecnologias: ["Python", "Flask", "Peewee ORM", "Git", "Uv"],
+            funcionalidades: ["Arquitetura MVT", "Cálculo de faturamento e lucro", "Gestão de vendas", "Modelação de banco de dados"]
         },
         {
             img: "sgv.png",
-            title: "SGVS-IyaSoft",
+            title: "SGVS — IyaSoft",
             categoria: "Sistema Empresarial",
             descricao: "Sistema de gestão comercial para pequenas empresas, permitindo controlar produtos, fornecedores, vendas, estoque e relatórios operacionais.",
             resultado: "Centraliza operações comerciais e facilita o acompanhamento das vendas e do estoque.",
             github: "https://github.com/luby404/SGV-sistema-gest-o-venda",
             link: "https://sgve.onrender.com/",
-            stacks: [
-                "Arquitetura MVC",
-                "API REST",
-                "Gestão de estoque",
-                "Gestão de vendas",
-                "Modelação de banco de dados",
-                "React",
-                "FastAPI",
-                "Python",
-                "Flask"
-            ]
+            tecnologias: ["Python", "Flask", "FastAPI", "React"],
+            funcionalidades: ["Arquitetura MVC", "API REST", "Gestão de estoque", "Gestão de vendas", "Modelação de banco de dados"]
         },
         {
             img: "propinangola.png",
@@ -71,17 +45,8 @@ export default function Projetos() {
             resultado: "Cria uma ponte entre estudantes e pessoas ou organizações interessadas em apoiar a educação.",
             github: "",
             link: "https://propinangola.org/",
-            stacks: [
-                "Arquitetura web",
-                "Sistema de autenticação",
-                "Integração de pagamentos",
-                "Cache e sessões",
-                "Gestão de ficheiros",
-                "Python",
-                "Flask",
-                "Redis",
-                "JavaScript"
-            ]
+            tecnologias: ["Python", "Flask", "Redis", "JavaScript"],
+            funcionalidades: ["Arquitetura web", "Sistema de autenticação", "Integração de pagamentos", "Cache e sessões", "Gestão de ficheiros"]
         },
         {
             img: "gestao_pedidos.png",
@@ -91,18 +56,8 @@ export default function Projetos() {
             resultado: "Melhora o fluxo de atendimento e facilita o controlo das operações do restaurante.",
             github: "",
             link: "https://sgrestaurante.onrender.com/",
-            stacks: [
-                "Arquitetura MVC",
-                "Gestão de pedidos",
-                "Gestão de mesas",
-                "Gestão de estoque",
-                "Cardápio digital",
-                "Atualização de estados",
-                "Python",
-                "Flask",
-                "JavaScript",
-                "HTML/CSS"
-            ]
+            tecnologias: ["Python", "Flask", "JavaScript", "HTML/CSS"],
+            funcionalidades: ["Arquitetura MVC", "Gestão de pedidos", "Gestão de mesas", "Gestão de estoque", "Cardápio digital", "Atualização de estados"]
         },
         {
             img: "webevent.png",
@@ -112,16 +67,8 @@ export default function Projetos() {
             resultado: "Ajuda developers a testarem integrações e identificarem problemas rapidamente.",
             github: "",
             link: "https://webevent.pythonanywhere.com/",
-            stacks: [
-                "Integração de Webhooks",
-                "Recepção de eventos HTTP",
-                "Inspeção de payloads",
-                "Debug de APIs",
-                "Processamento de eventos",
-                "Python",
-                "Flask",
-                "HTML"
-            ]
+            tecnologias: ["Python", "Flask", "HTML"],
+            funcionalidades: ["Integração de webhooks", "Recepção de eventos HTTP", "Inspeção de payloads", "Debug de APIs", "Processamento de eventos"]
         },
         {
             img: "saas_cardapio.png",
@@ -131,50 +78,23 @@ export default function Projetos() {
             resultado: "Reduz custos com impressões e melhora a experiência do cliente durante o atendimento.",
             github: "",
             link: "",
-            stacks: [
-                "Arquitetura SaaS",
-                "Cardápio via QR Code",
-                "QR Code",
-                "Gestão de produtos",
-                "Atualização em tempo real",
-                "React",
-                "FastAPI",
-                "Python"
-            ]
+            tecnologias: ["Python", "FastAPI", "React"],
+            funcionalidades: ["Arquitetura SaaS", "Cardápio via QR Code", "Gestão de produtos", "Atualização em tempo real"]
         }
     ]
 
     const num = projetosData.length
 
     const [index, setIndex] = useState(0)
-    const [projeto, setProjeto] = useState(projetosData[0])
-
-    useEffect(() => {
-        setProjeto(projetosData[index])
-    }, [index])
-
+    const projeto = projetosData[index]
 
     function nextProjeto() {
-        setIndex((prev) => {
-            if (prev + 1 >= num) {
-                return 0
-            }
-
-            return prev + 1
-        })
+        setIndex((prev) => (prev + 1 >= num ? 0 : prev + 1))
     }
-
 
     function previousProjeto() {
-        setIndex((prev) => {
-            if (prev - 1 < 0) {
-                return num - 1
-            }
-
-            return prev - 1
-        })
+        setIndex((prev) => (prev - 1 < 0 ? num - 1 : prev - 1))
     }
-
 
     return (
         <div className="projetos" id="projetos">
@@ -187,8 +107,7 @@ export default function Projetos() {
                     </span>
                 </div>
 
-
-                <div className="column">
+                <div className="column" aria-live="polite">
 
                     <div className="row">
 
@@ -196,20 +115,24 @@ export default function Projetos() {
                             {projeto.title}
                         </h3>
 
-
                         <div className="row2">
+
+                            <span className="text_projeto_indicador">
+                                {index + 1} / {num}
+                            </span>
 
                             <button
                                 className="button"
                                 onClick={previousProjeto}
+                                aria-label="Projeto anterior"
                             >
                                 <i className="ri-arrow-left-line"></i>
                             </button>
 
-
                             <button
                                 className="button"
                                 onClick={nextProjeto}
+                                aria-label="Próximo projeto"
                             >
                                 <i className="ri-arrow-right-line"></i>
                             </button>
@@ -218,11 +141,9 @@ export default function Projetos() {
 
                     </div>
 
-
                     <p className="text_desc">
                         {projeto.descricao}
                     </p>
-
 
                     <p className="text_desc">
                         <strong>Resultado:</strong> {projeto.resultado}
@@ -230,41 +151,38 @@ export default function Projetos() {
 
                 </div>
 
-
-
                 <div className="projetos_view">
-
                     <img
                         src={`/img/${projeto.img}`}
-                        alt={projeto.title}
+                        alt={`Captura de tela do projeto ${projeto.title}`}
                     />
-
                 </div>
 
-
-
-                <div className="row2">
-
-                    {
-                        projeto.stacks.map((el, index) => (
-                            <div
-                                key={index}
-                                className="text_projeto_card_stack"
-                            >
+                <div className="column projeto_tags_grupo">
+                    <span className="text_tags_titulo">Tecnologias</span>
+                    <div className="row2">
+                        {projeto.tecnologias.map((el, i) => (
+                            <div key={i} className="text_projeto_card_stack">
                                 {el}
                             </div>
-                        ))
-                    }
-
+                        ))}
+                    </div>
                 </div>
 
-
+                <div className="column projeto_tags_grupo">
+                    <span className="text_tags_titulo">Funcionalidades</span>
+                    <div className="row2">
+                        {projeto.funcionalidades.map((el, i) => (
+                            <div key={i} className="text_projeto_card_feature">
+                                {el}
+                            </div>
+                        ))}
+                    </div>
+                </div>
 
                 <div className="row2">
 
-
-                    {
-                        projeto.github &&
+                    {projeto.github &&
                         <a
                             href={projeto.github}
                             target="_blank"
@@ -272,16 +190,11 @@ export default function Projetos() {
                             className="button button2"
                         >
                             <i className="ri-github-fill"></i>
-                            <span>
-                                Ver Repositorio
-                            </span>
+                            <span>Ver Repositório</span>
                         </a>
                     }
 
-
-
-                    {
-                        projeto.link &&
+                    {projeto.link &&
                         <a
                             href={projeto.link}
                             target="_blank"
@@ -289,15 +202,11 @@ export default function Projetos() {
                             className="button button2"
                         >
                             <i className="ri-earth-fill"></i>
-                            <span>
-                                Ver Projeto
-                            </span>
+                            <span>Ver Projeto</span>
                         </a>
                     }
 
-
                 </div>
-
 
             </div>
 

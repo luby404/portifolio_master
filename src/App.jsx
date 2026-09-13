@@ -9,6 +9,8 @@ import Habilidades from './pages/sections/habilidades/Habilidades'
 import Projetos from './pages/sections/Projetos/Projetos'
 import Contato from './pages/sections/contato/Contato'
 import Footer from './pages/footer/Footer'
+import Experiencia from './pages/sections/experiences/Experiencia'
+import Depoimentos from './pages/sections/depoimentos/Depoimentos'
 
 
 function App() {
@@ -21,6 +23,8 @@ function App() {
       <Sobre/>
       <Habilidades/>
       <Projetos/>
+      <Experiencia />
+      <Depoimentos />
       <Contato/>
       <Habilidades/>
     </>

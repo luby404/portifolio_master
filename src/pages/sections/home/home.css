@@ -15,14 +15,21 @@
     margin: 0 auto;
 }
 
+.text_color {
+    color: var(--primaria);
+    font-size: 1rem;
+}
+
 .infos_hero {
     width: 100%;
     max-width: 700px;
     margin: 0 auto;
 
     display: flex;
-    justify-content: start;
-    align-items: start;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
 }
 
 .name_user {

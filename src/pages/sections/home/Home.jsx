@@ -1,9 +1,6 @@
 import { ScrollReveal } from "../../components/ScrollReveal"
 import "./home.css"
 
-import develop_img from "../../../assets/develop_header.svg"
-import Habilidades from "../habilidades/Habilidades"
-
 export default function Home() {
     return (
         <ScrollReveal>
@@ -13,11 +10,11 @@ export default function Home() {
 
                     <span className="text-app text_float">Olá, eu sou</span>
                     <strong className="name_user">Ricardo Cayoca</strong>
+
+                    <strong><span className="text_color">Back-end Developer</span> & System Design Enthusiast</strong>
                     <span className="text-app text-color text_p">
-                        Software Developer, especializado na construção de aplicações escaláveis desde a sua concepção.
-
+                        Focado na construção de aplicações escaláveis desde a sua concepção.
                     </span>
-
 
                     <ScrollReveal>
 
@@ -33,9 +30,6 @@ export default function Home() {
                         </div>
                     </ScrollReveal>
 
-                </div>
-                <div className="banner_hero">
-                    <img src={develop_img} alt="" />
                 </div>
 
             </div>
