@@ -5,7 +5,6 @@ import { ScrollReveal } from "../../components/ScrollReveal"
 
 export default function Sobre() {
 
-    // Stack organizada por categoria — mais fácil de escanear que uma lista solta
     const stacks = {
         "Back-end": ["Python", "Django", "FastAPI", "Flask", "SQLAlchemy", "Peewee"],
         "Banco de Dados": ["PostgreSQL", "MySQL", "Redis"],
