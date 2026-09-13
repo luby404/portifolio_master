@@ -10,7 +10,7 @@ export default function Sobre() {
         "Back-end": ["Python", "Django", "FastAPI", "Flask", "SQLAlchemy", "Peewee"],
         "Banco de Dados": ["PostgreSQL", "MySQL", "Redis"],
         "Front-end (complementar)": ["JavaScript", "React", "HTML", "CSS"],
-        "Arquitetura & Padrões": ["API Design", "Database Modeling", "MVC", "MVT"],
+        "Arquitetura & Padrões": ["API Design", "Database Modeling", "MVC", "MVT", "cache Aside pattern", "transactional outbox pattern"],
         "Ferramentas": ["Git", "Docker"],
     }
 
