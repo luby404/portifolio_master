@@ -7,6 +7,12 @@ export default function Depoimentos() {
     // Adicionar novos itens aqui à medida que forem coletados.
     const depoimentos = [
         {
+            nome: "Diamantino Teca",
+            cargo: "Presidente | PropinAngola",
+            projeto: "PropinAngola",
+            texto: "O Ricardo Cayoca trabalha connosco na PropinAngola como responsável técnico da plataforma, acompanhando todo o processo tecnológico, desde a arquitetura, modelagem de dados e desenvolvimento, até às integrações com sistemas de pagamento e outras funcionalidades. É um profissional autónomo, organizado, comprometido e com uma boa compreensão das necessidades do negócio, contribuindo de forma importante para o crescimento e evolução da plataforma.",
+        },
+        {
             nome: "Ali",
             cargo: "Dono — Cantina",
             projeto: "Controle de Lucro",
