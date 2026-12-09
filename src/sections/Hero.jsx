@@ -9,7 +9,7 @@ export default function Hero() {
             <ScrollReveal>
 
             <div className="w-ful max-w-4xl mx-auto flex flex-col justify-between items-center gap-4 text-center">
-                <div className="font-extrabold text-7xl text-primary">
+                <div className="font-extrabold text-7xl md:text-7xl text-primary">
                     <span>Ricardo Cayoca</span>
                 </div>
                 <div className="">

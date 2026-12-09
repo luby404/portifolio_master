@@ -1,3 +1,5 @@
+import { title } from "framer-motion/client"
+
 const habilidades = [
     [
         "Linguagens e frameworks",
@@ -83,4 +85,31 @@ const projectosData = [
     }
 ]
 
-export { habilidades, experienca, projectosData }
+const stepworkData = [
+    {
+        title: "Entender o problema",
+        text: "Começo por perceber o objetivo, quem vai usar o sistema e que restrições existem. Só depois falo de tecnologia.",
+    },
+    {
+        title: "Planear e desenhar",
+        text:   "Defino a estrutura da solução: os dados, as funcionalidades e como a interface vai funcionar, antes de escrever código."
+    },
+    {
+        title: "Desenvolver",
+        text:   "Construo o sistema de ponta a ponta, do servidor à interface, em ciclos curtos e com testes ao longo do caminho."
+    },
+    {
+        title: "Integrar e validar",
+        text:   "Ligo o sistema a serviços externos, como pagamentos bancários, e confirmo que tudo funciona junto antes de avançar."
+    },
+    {
+        title: "Publicar",
+        text:   "Coloco o sistema online num servidor configurado por mim, pronto para ser usado."
+    },
+    {
+        title: "Acompanhar e evoluir",
+        text:   "Monitorizo o sistema, corrijo problemas e vou melhorando com base no uso real."
+    }
+]
+
+export { habilidades, experienca, projectosData, stepworkData }
