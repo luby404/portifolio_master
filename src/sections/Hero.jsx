@@ -1,0 +1,33 @@
+import Button from "../components/Button";
+import Icons from "../components/Icons";
+
+export default function Hero() {
+    return (
+        <section className="w-full h-screen flex flex-col gap-3 items-center justify-center p-5">
+
+            <div className="w-ful max-w-4xl mx-auto flex flex-col justify-between items-center gap-4 text-center">
+                <div className="font-extrabold text-7xl text-primary">
+                    <span>Ricardo Cayoca</span>
+                </div>
+                <div className="">
+                    <span>Back-end Developer & System Design Enthusiast</span>
+                </div>
+                <p className="text-md text-gray-400">
+                    Mais do que escrever código, preocupo-me com arquitetura, 
+                    modelação de bases de dados, design de APIs, 
+                    performance e manutenção — criando soluções preparadas para crescer.
+                </p>
+                <div className="flex item-center gap-3 justify-center">
+                    <Button>
+                        <span>Fale comigo</span>
+                    </Button>
+                    <Button line={true}>
+                        <span>Ver projectos</span>
+                    </Button>
+                </div>
+                <Icons />
+            </div>
+
+        </section>
+    )
+}
