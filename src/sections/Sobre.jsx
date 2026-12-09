@@ -10,7 +10,7 @@ export default function Sobre() {
             <div className="flex max-w-4xl w-full flex-col gap-3">
                 <h1>Sobre</h1>
 
-                <div className="grid grid-cols-2 gap-2.5 items-start justify-between">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 items-start justify-between">
 
                     <div className="border rounded-3xl overflow-hidden h-full">
                         <img src="imgs/eu.png" className="h-fit" alt="" />

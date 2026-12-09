@@ -13,7 +13,7 @@ export default function Habilidades(){
                     return (
                         <div className="flex flex-col gap-1.5" key={index}>
                             <span className="text-sm font-bold">{el[0]}</span>
-                            <div className="flex items-start gap-2">
+                            <div className="flex items-start gap-2 flex-wrap">
                                 {
                                     el[1].map((k, i)=>{
                                         return (
