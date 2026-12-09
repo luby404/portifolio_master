@@ -2,6 +2,8 @@
 
 @custom-variant dark (&:is(.dark *));
 
+
+
 :root {
   --background: oklch(0.9813 0.0100 238.5069);
   --foreground: oklch(0.1807 0.0207 239.8394);
@@ -171,3 +173,11 @@
     @apply bg-background text-foreground;
   }
 }
+
+.bg_app {
+  background:
+  radial-gradient(circle at 50% 100%, var(--color-primary) 0%, transparent 60%),
+          radial-gradient(circle at 50% 100%, var(--primary) 0%, transparent 30%),
+          radial-gradient(circle at 50% 100%, #000000 0%, transparent 30%)
+}
+

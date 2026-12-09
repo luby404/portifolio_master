@@ -9,23 +9,32 @@ export default function Footer() {
                 <p className="text-sm opacity-80">Escreve-me com o que precisas e respondo o mais rápido possível.</p>
 
                 <div className="flex items-start gap-3 justify-start flex-wrap w-full">
-                    <Button>
-                        <i className="ri-whatsapp-fill"></i>
-                        <span>Whatsapp</span>
-                    </Button>
-                    <Button line={true}>
-                        <i className="ri-phone-line"></i>
-                        <span>Ligar</span>
-                    </Button>
-                    <Button line={true}>
-                        <i className="ri-mail-line"></i>
-                        <span>Email</span>
-                    </Button>
-                    <Button line={true}>
-                        <i className="ri-facebook-fill"></i>
-                        <span>Facebook</span>
-                    </Button>
-                    
+                    <a href="https://wa.me/+244931617941" target="_blank" className="animate-bounce">
+                        <Button>
+                            <i className="ri-whatsapp-fill"></i>
+                            <span>Whatsapp</span>
+                        </Button>
+                    </a>
+                    <a href="tel:+244931617941">
+                        <Button line={true}>
+                            <i className="ri-phone-line"></i>
+                            <span>Ligar</span>
+                        </Button>
+                    </a>
+                    <a href="https://github.com/luby404/">
+                        <Button line={true}>
+                            <i className="ri-github-line"></i>
+                            <span>GitHub</span>
+                        </Button>
+                    </a>
+                    <a href="https://www.facebook.com/luby.preta" target="_blank">
+                        <Button line={true}>
+                            <i className="ri-facebook-fill"></i>
+                            <span>Facebook</span>
+                        </Button>
+                    </a>
+
+
                 </div>
             </div>
 

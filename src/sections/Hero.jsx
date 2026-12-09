@@ -1,9 +1,12 @@
 import Button from "../components/Button";
 import Icons from "../components/Icons";
+import { ScrollReveal } from "../components/ScrollReveal";
 
 export default function Hero() {
     return (
-        <section className="w-full h-screen flex flex-col gap-3 items-center justify-center p-5">
+        <section className="w-full h-screen flex flex-col gap-3 items-center justify-center p-5 bg_app">
+
+            <ScrollReveal>
 
             <div className="w-ful max-w-4xl mx-auto flex flex-col justify-between items-center gap-4 text-center">
                 <div className="font-extrabold text-7xl text-primary">
@@ -27,6 +30,7 @@ export default function Hero() {
                 </div>
                 <Icons />
             </div>
+            </ScrollReveal>
 
         </section>
     )

@@ -39,13 +39,20 @@ const experienca = [
         ]
     },
     {
-        title: "Desenvolvedor Web, PropinaAngola",
-        data: "Contrato, outubro 2025 a dezembro 2026",
+        title: "Desenvolvedor Full-Stack, Vitrine",
+        data: "Freelancer, novembro a dezembro 2026",
         res: [
-            "Modelei a arquitetura do sistema e desenvolvi a API.",
-            "Integrei o sistema de pagamento bancário com a plataforma.",
-            "Configurei o servidor VPS com NGINX e implementei a monitorização.",
-            "Implementei autenticação e controlo de permissões.",
+            "Modelei a base de dados e configurei o PostgreSQL.",
+            "Estruturei a aplicação em arquitetura MVC.",
+            "Implementei autenticação e controlo de permissões."
+        ]
+    },
+    {
+        title: "Desenvolvedor Full-Stack, Tchova",
+        data: "SaaS, março a maio 2025",
+        res: [
+            "Modelei a base de dados e estruturei a aplicação em arquitetura MVC.",
+            "Administrei o sistema em produção.",
         ]
     }
 ]

@@ -2,6 +2,7 @@ import { useState } from "react"
 import Circle from "../components/Circle"
 
 import { experienca } from "../utils/data"
+import { ScrollReveal } from "../components/ScrollReveal"
 
 export default function Experiencia() {
 
@@ -23,18 +24,22 @@ export default function Experiencia() {
                             return (
                                 <div className="relative pl-5 flex flex-col gap-2.5">
                                     <Circle />
-                                    <div>
-                                        <span className="font-bold text-xl">{v.title}</span>
-                                        <p className="text-sm text-primary">{v.data}</p>
-                                    </div>
+                                    <ScrollReveal>
+                                        <div>
+                                            <span className="font-bold text-xl">{v.title}</span>
+                                            <p className="text-sm text-primary">{v.data}</p>
+                                        </div>
+                                    </ScrollReveal>
                                     <div className="flex flex-col gap-2.5">
                                         {
                                             v.res.map((i, ii) => {
                                                 return (
-                                                    <div key={ii} className="flex items-center gap-2 text-sm">
-                                                        <div className="w-1 h-1 bg-primary rounded-full"></div>
-                                                        <span>{i}</span>
-                                                    </div>
+                                                    <ScrollReveal x={-150}>
+                                                        <div key={ii} className="flex items-center gap-2 text-sm">
+                                                            <div className="w-1 h-1 bg-primary rounded-full"></div>
+                                                            <span>{i}</span>
+                                                        </div>
+                                                    </ScrollReveal>
                                                 )
                                             })
                                         }
