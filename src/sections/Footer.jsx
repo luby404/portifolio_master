@@ -27,12 +27,7 @@ export default function Footer() {
                             <span>GitHub</span>
                         </Button>
                     </a>
-                    <a href="https://www.facebook.com/luby.preta" target="_blank">
-                        <Button line={true}>
-                            <i className="ri-facebook-fill"></i>
-                            <span>Facebook</span>
-                        </Button>
-                    </a>
+                    
 
 
                 </div>

@@ -7,7 +7,7 @@ import { useEffect } from "react";
 
 export default function Projecto() {
 
-    var  [index, setIndex] = useState(1)
+    var  [index, setIndex] = useState(0)
     const [view, setView]  = useState(projectosData[index])
 
     useEffect(()=>{
