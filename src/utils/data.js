@@ -84,10 +84,25 @@ const experienca = [
 
 const projectosData = [
     {
+        img: "buka.png",
+        title: "Buka",
+        descricao: "Sistema de gestão de propinas desenvolvido com Django, com painel administrativo e portal do estudante para consultar o histórico de propinas pagas.",
+        link: "",
+        tecnologias: [
+            "Python",
+            "Django",
+            "HTML5",
+            "CSS3",
+            "Tailwind CSS",
+            "SQLite",
+            "PostgreSQL"
+        ]
+    },
+    {
         img: "biscan.png",
         title: "BIScan",
         descricao: "API desenvolvida para extrair e estruturar automaticamente informações de Bilhetes de Identidade angolanos a partir de imagens. O projeto explora conceitos de System Design, arquitetura de software, Domain-Driven Design (DDD) e Clean Code, com foco na separação de responsabilidades e manutenção.",
-        link: "https://github.com/luby404/biscan",
+        link: "",
         tecnologias: [
             "Python",
             "Flask",
