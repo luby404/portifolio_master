@@ -16,17 +16,21 @@ export default function Hero() {
                         <span>Back-end Developer | Software Architecture & System Design</span>
                     </div>
                     <p className="text-md text-gray-400">
-                        Mais do que escrever código, preocupo-me com arquitetura, 
-                        modelação de bases de dados, design de APIs, 
+                        Mais do que escrever código, preocupo-me com arquitetura,
+                        modelação de bases de dados, design de APIs,
                         performance e manutenção — criando soluções preparadas para crescer.
                     </p>
                     <div className="flex item-center gap-3 justify-center">
-                        <Button>
-                            <span>Fale comigo</span>
-                        </Button>
-                        <Button line={true}>
-                            <span>Ver projectos</span>
-                        </Button>
+                        <a href="#footer">
+                            <Button>
+                                <span>Fale comigo</span>
+                            </Button>
+                        </a>
+                        <a href="#projetos">
+                            <Button line={true}>
+                                <span>Ver projectos</span>
+                            </Button>
+                        </a>
                     </div>
                     <Icons />
                 </div>

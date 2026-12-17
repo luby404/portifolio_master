@@ -2,7 +2,7 @@ import Projecto from "../components/Projecto";
 
 export default function Projectos() {
     return (
-        <section className="p-4 min-h-80 flex flex-col items-center justify-center">
+        <section className="p-4 min-h-80 flex flex-col items-center justify-center" id="projetos">
 
             <div className="w-full mx-auto max-w-5xl flex flex-col gap-3">
 

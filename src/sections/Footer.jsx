@@ -2,7 +2,7 @@ import Button from "../components/Button";
 
 export default function Footer() {
     return (
-        <section className="w-full flex flex-col gap-10 p-3">
+        <section className="w-full flex flex-col gap-10 p-3" id="footer">
 
             <div className="w-full mx-auto max-w-5xl py-10 bg-emerald-950 px-20 max-md:p-4  rounded-md flex flex-col gap-4 justify-start items-start">
                 <span className="text-2xl font-bold">Tens um sistema para construir?</span>
