@@ -24,22 +24,20 @@ export default function Sobre() {
                         </div>
                     </ScrollReveal>
 
-                    <ScrollReveal x={100}>
-                        <div className="flex items-start flex-col gap-3 p-5 rounded-md w-full max-w-xl">
+                    <div className="flex items-start flex-col gap-3 p-5 rounded-md w-full max-w-xl">
 
+                        <ScrollReveal x={100}>
                             <p className="text-sm">
                                 Sou Ricardo Cayoca, desenvolvedor de software especializado em back-end, com mais de 6 anos de experiência em Python.
                                 Tenho experiência no desenvolvimento de APIs, integração de serviços, modelação de bases de dados e implementação de sistemas em produção. Trabalho principalmente com Django, Flask e FastAPI, com atenção especial à arquitetura, desempenho, organização e manutenção do software.
                                 Também tenho experiência com React e Next.js, permitindo-me desenvolver soluções completas quando necessário.
                             </p>
                             <div className="border w-full"></div>
+                        </ScrollReveal>
 
-                            <Habilidades />
+                        <Habilidades />
 
-
-
-                        </div>
-                    </ScrollReveal>
+                    </div>
 
                 </div>
             </div>
