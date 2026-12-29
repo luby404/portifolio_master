@@ -46,6 +46,18 @@ const habilidades = [
 
 const experienca = [
     {
+        title: "Desenvolvedor Full-Stack, IyaPay",
+        data: "Projeto SaaS, Setembro de 2026 até ao presente", 
+        res: [
+            "Desenvolvi o backend e o frontend da plataforma de pagamentos com Django e Tailwind CSS.",
+            "Criei a API para geração de cobranças e acompanhamento do estado dos pagamentos.",
+            "Implementei a gestão de chaves de API, permitindo criar, ativar e desativar credenciais de integração.",
+            "Implementei webhooks para notificar automaticamente as mudanças de estado dos pagamentos.",
+            "Utilizei Celery e Redis para o processamento assíncrono e distribuído de tarefas.",
+            "Desenvolvi o fluxo de pedidos de saque e o cálculo automático da taxa de 3% por pagamento."
+        ]
+    },
+    {
         title: "Desenvolvedor Full-Stack, PropinaAngola",
         data: "Contrato, outubro de 2025 a dezembro de 2026",
         res: [
@@ -81,83 +93,48 @@ const experienca = [
 ];
 
 
-
 const projectosData = [
     {
-        img: "buka.png",
-        title: "Buka",
-        descricao: "Sistema de gestão de propinas desenvolvido com Django, com painel administrativo e portal do estudante para consultar o histórico de propinas pagas.",
-        link: "",
-        tecnologias: [
-            "Python",
-            "Django",
-            "HTML5",
-            "CSS3",
-            "Tailwind CSS",
-            "SQLite",
-            "PostgreSQL"
-        ]
-    },
-    {
-        img: "biscan.png",
-        title: "BIScan",
-        descricao: "API desenvolvida para extrair e estruturar automaticamente informações de Bilhetes de Identidade angolanos a partir de imagens. O projeto explora conceitos de System Design, arquitetura de software, Domain-Driven Design (DDD) e Clean Code, com foco na separação de responsabilidades e manutenção.",
-        link: "",
-        tecnologias: [
-            "Python",
-            "Flask",
-            "Pillow",
-            "pyzbar",
-            "Pydantic",
-            "REST API",
-            "DDD",
-            "Clean Code",
-            "System Design"
-        ]
-    },
-    {
-        img: "vitrine.png",
-        title: "Vitrine",
-        descricao: "Plataforma que aproxima estudantes universitários de empresas e profissionais. Permite que professores e profissionais apresentem estudantes que consideram preparados para oportunidades de estágio, trabalho freelancer e contratação.",
-        link: "https://cambala.pythonanywhere.com/",
-        tecnologias: [
-            "Python",
-            "Django",
-            "PostgreSQL",
-            "MVT",
-            "Tailwind CSS",
-            "HTML",
-            "JavaScript"
-        ]
-    },
-    {
-        img: "tchova.png",
-        title: "Tchova",
-        descricao: "Aplicação SaaS de gestão financeira para pequenos negócios. Permite registar entradas e saídas, acompanhar o fluxo de caixa diário e consultar relatórios financeiros, substituindo os controlos manuais em cadernos e planilhas.",
-        link: "https://tchova.pythonanywhere.com/",
-        tecnologias: [
-            "Python",
-            "Flask",
-            "SQLite",
-            "JavaScript",
-            "HTML",
-            "CSS"
-        ]
+        img: "iyapay.png",
+        title: "IyaPay",
+        descricao: "Plataforma de pagamentos que permite a programadores e empreendedores criar cobranças por API e acompanhar cada pagamento até à confirmação, sem verificação manual. Inclui gestão de chaves de API, notificações por webhooks e pedidos de saque.",
+        link: "", 
+        tecnologias: ["Python", "Django", "Tailwind CSS", "Celery", "Redis", "REST API", "Webhooks", "MVC", "Processamento distribuído"]
     },
     {
         img: "propinangola.png",
         title: "PropinaAngola",
         descricao: "Plataforma digital que conecta estudantes, instituições e apoiadores, facilitando processos de apoio financeiro académico e acompanhamento de estudantes. Inclui integração com serviços de pagamento bancário, geração de cobranças e gestão de relatórios de pagamentos.",
         link: "https://propinangola.org/",
-        tecnologias: [
-            "Python",
-            "Flask",
-            "Redis",
-            "JavaScript",
-            "APIs REST",
-            "Integração com PSP",
-            "CSV"
-        ]
+        tecnologias: ["Python", "Flask", "Redis", "JavaScript", "APIs REST", "Integração com PSP", "CSV"]
+    },
+    {
+        img: "tchova.png",
+        title: "Tchova",
+        descricao: "Aplicação SaaS de gestão financeira para pequenos negócios. Permite registar entradas e saídas, acompanhar o fluxo de caixa diário e consultar relatórios financeiros, substituindo os controlos manuais em cadernos e planilhas.",
+        link: "https://tchova.pythonanywhere.com/",
+        tecnologias: ["Python", "Flask", "SQLite", "JavaScript", "HTML", "CSS"]
+    },
+    {
+        img: "vitrine.png",
+        title: "Vitrine",
+        descricao: "Plataforma que aproxima estudantes universitários de empresas e profissionais. Permite que professores e profissionais apresentem estudantes que consideram preparados para oportunidades de estágio, trabalho freelancer e contratação.",
+        link: "https://cambala.pythonanywhere.com/",
+        tecnologias: ["Python", "Django", "PostgreSQL", "MVT", "Tailwind CSS", "HTML", "JavaScript"]
+    },
+    {
+        img: "biscan.png",
+        title: "BIScan",
+        descricao: "API desenvolvida para extrair e estruturar automaticamente informações de Bilhetes de Identidade angolanos a partir de imagens. O projeto explora conceitos de System Design, arquitetura de software, Domain-Driven Design (DDD) e Clean Code, com foco na separação de responsabilidades e manutenção.",
+        link: "https://biscan.vercel.app/",
+        tecnologias: ["Python", "Flask", "Pillow", "pyzbar", "Pydantic", "REST API", "DDD", "Clean Code", "System Design"]
+    },
+    {
+        img: "buka.png",
+        title: "Buka",
+        descricao: "Sistema de gestão de propinas desenvolvido com Django, com painel administrativo e portal do estudante para consultar o histórico de propinas pagas.",
+        link: "",
+        tecnologias: ["Python", "Django", "HTML5", "CSS3", "Tailwind CSS", "SQLite", "PostgreSQL"]
     }
 ];
 

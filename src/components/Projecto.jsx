@@ -39,13 +39,13 @@ export default function Projecto() {
                     <p className="text-xs">{view.descricao}</p>
                 </div>
 
-                <div className={`aspect-video rounded-xl overflow-hidden ${loaded ? "" : "animate-pulse bg-gray-500/20"}`}>
+                <div className={`aspect-video  border rounded-xl overflow-hidden ${loaded ? "" : "animate-pulse bg-gray-500/20"}`}>
                     <img
                         key={src}
                         src={src}
                         alt={view.title}
                         onLoad={() => setLoadedSrc(src)}
-                        className={`w-full h-full object-cover transition-opacity duration-300 ${loaded ? "opacity-100" : "opacity-0"}`}
+                        className={`w-full h-full  transition-opacity duration-300 ${loaded ? "opacity-100" : "opacity-0"}`}
                     />
                 </div>
 
